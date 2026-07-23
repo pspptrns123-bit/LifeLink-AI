@@ -1,0 +1,18 @@
+{
+  "name": "lifelink-ai",
+  "version": "1.0.0",
+  "description": "LifeLink AI web app with Node.js backend for MySQL connection",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js",
+    "api": "node server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^4.22.2",
+    "mysql2": "^3.23.1"
+  }
+}
